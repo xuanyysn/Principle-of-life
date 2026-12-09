@@ -1,0 +1,90 @@
+{
+  "portrait": "",
+  "videos": [
+    {
+      "title": "如何把知识转化为生活中的行动？",
+      "category": "knowledge",
+      "description": "从知识理解到实际应用。",
+      "date": "",
+      "cover": "",
+      "url": ""
+    },
+    {
+      "title": "记录生活的第一章",
+      "category": "life",
+      "description": "用影像保存真实的生活与变化。",
+      "date": "",
+      "cover": "",
+      "url": ""
+    },
+    {
+      "title": "一段工作经历能留下些什么？",
+      "category": "growth",
+      "description": "复盘经历，思考下一阶段的发展方向。",
+      "date": "",
+      "cover": "",
+      "url": ""
+    }
+  ],
+  "essays": [
+    {
+      "title": "如何将一段工作经历转化为未来的发展价值？",
+      "description": "关于经历、复盘与下一次选择。",
+      "date": "",
+      "url": ""
+    },
+    {
+      "title": "为什么我想要记录自己的成长？",
+      "description": "关于创作动机、个人表达与长期积累。",
+      "date": "",
+      "url": ""
+    },
+    {
+      "title": "学习应该发生在行动之前，还是之后？",
+      "description": "探索行动、反馈与学习之间的关系。",
+      "date": "",
+      "url": ""
+    }
+  ],
+  "principles": [
+    {
+      "title": "以实践检验认知",
+      "description": "通过实际行动和结果，判断自己的理解是否成立。",
+      "state": "待验证"
+    },
+    {
+      "title": "从问题出发学习",
+      "description": "先发现真实问题，再寻找能够帮助解决问题的知识。",
+      "state": "待验证"
+    },
+    {
+      "title": "让经历成为经验",
+      "description": "通过记录、复盘和验证，把经历转化为可以再次使用的方法。",
+      "state": "待验证"
+    }
+  ],
+  "social": [
+    {
+      "name": "GitHub",
+      "url": "https://github.com/xuanyysn"
+    },
+    {
+      "name": "Bilibili",
+      "url": ""
+    },
+    {
+      "name": "小红书",
+      "url": ""
+    },
+    {
+      "name": "抖音",
+      "url": ""
+    }
+  ],
+  "settings": {
+    "headline": "记录成长，\n探索生活的可能。",
+    "intro": "你好，我是 Hugh。我希望通过文字与影像，记录自己如何认识世界、理解知识、解决问题，以及在实践中不断改变自己。",
+    "about": "我对知识、商业、个人成长以及人的行为方式保持好奇。比起记住一个结论，我更想理解它为什么成立，以及它能否解决真实生活中的问题。\n\n我创建这个网站，是为了给自己的思考、经历和作品留下一份可以长期回看的档案。"
+  },
+  "materials": []
+}
